@@ -18,9 +18,9 @@ static const int SPELL_HEART_Y = 1;
 static const float HEART_SCALE = 1.5f;
 static const float HEART_SPACING = HEART_W * HEART_SCALE + 4.f;  // 48 + 4 = 52
 
-// 状态栏位置和大小
-static const float STATUS_BAR_X = 800.f;
-static const float STATUS_BAR_WIDTH = 450.f;
+// 状态栏位置和大小（UI区域内，靠右对齐）
+static const float STATUS_BAR_X = 960.f;
+static const float STATUS_BAR_WIDTH = 316.f;
 static const float STATUS_BAR_HEIGHT = 25.f;
 
 // Boss状态栏
@@ -52,12 +52,6 @@ void GameUI::update(float deltaTime) {
 }
 
 void GameUI::draw(sf::RenderWindow& window) {
-    // 绘制简单的分隔线（左侧边界）
-    sf::RectangleShape divider(sf::Vector2f(2.f, 960.f));
-    divider.setFillColor(sf::Color(80, 80, 80, 100));
-    divider.setPosition(960.f, 0.f);
-    window.draw(divider);
-
     // ========== 绘制状态栏 ==========
 
     // Boss血条标签
@@ -134,13 +128,13 @@ void GameUI::draw(sf::RenderWindow& window) {
 
     // ========== 原有UI ==========
 
-    // 残机图标和数字 - 右上角
+    // 残机图标和数字 - 右上角UI区域
     for (int i = 0; i < m_stats.life && i < 5; ++i) {
         sf::Sprite heart;
         heart.setTexture(m_lifeTexture);
         heart.setTextureRect(sf::IntRect(LIFE_HEART_X, LIFE_HEART_Y, HEART_W, HEART_H));
         heart.setScale(1.2f, 1.2f);
-        heart.setPosition(800.f + i * 40.f, 145.f);
+        heart.setPosition(960.f + i * 40.f, 145.f);
         window.draw(heart);
     }
 
@@ -150,16 +144,16 @@ void GameUI::draw(sf::RenderWindow& window) {
         spell.setTexture(m_lifeTexture);
         spell.setTextureRect(sf::IntRect(SPELL_HEART_X, SPELL_HEART_Y, HEART_W, HEART_H));
         spell.setScale(1.2f, 1.2f);
-        spell.setPosition(800.f + i * 40.f, 180.f);
+        spell.setPosition(960.f + i * 40.f, 180.f);
         window.draw(spell);
     }
 
-    // 擦弹数 - 右下角
+    // 擦弹数 - 右下角UI区域
     sf::Text grazeText("Graze: " + std::to_string(m_stats.graze), m_font, 20);
     grazeText.setFillColor(sf::Color(200, 200, 200));
     grazeText.setOutlineColor(sf::Color::Black);
     grazeText.setOutlineThickness(1.f);
-    grazeText.setPosition(800.f, 920.f);
+    grazeText.setPosition(960.f, 920.f);
     window.draw(grazeText);
 
     // 难度显示
@@ -168,6 +162,6 @@ void GameUI::draw(sf::RenderWindow& window) {
     diffText.setFillColor(sf::Color(255, 200, 100));
     diffText.setOutlineColor(sf::Color::Black);
     diffText.setOutlineThickness(1.f);
-    diffText.setPosition(800.f, 220.f);
+    diffText.setPosition(960.f, 220.f);
     window.draw(diffText);
 }

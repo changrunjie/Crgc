@@ -2808,6 +2808,274 @@ CMakeFiles/game.dir/main.cpp.obj: D:/TheGametest/main.cpp \
   D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_hermite.tcc \
   D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_laguerre.tcc \
   D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/riemann_zeta.tcc \
+  D:/mingw64/x86_64-w64-mingw32/include/windows.h \
+  D:/mingw64/x86_64-w64-mingw32/include/sdkddkver.h \
+  D:/mingw64/x86_64-w64-mingw32/include/excpt.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h \
+  D:/mingw64/x86_64-w64-mingw32/include/stdarg.h \
+  D:/mingw64/x86_64-w64-mingw32/include/_mingw_stdarg.h \
+  D:/mingw64/x86_64-w64-mingw32/include/windef.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winapifamily.h \
+  D:/mingw64/x86_64-w64-mingw32/include/minwindef.h \
+  D:/mingw64/x86_64-w64-mingw32/include/specstrings.h \
+  D:/mingw64/x86_64-w64-mingw32/include/sal.h \
+  D:/mingw64/x86_64-w64-mingw32/include/concurrencysal.h \
+  D:/mingw64/x86_64-w64-mingw32/include/driverspecs.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winnt.h \
+  D:/mingw64/x86_64-w64-mingw32/include/_mingw_unicode.h \
+  D:/mingw64/x86_64-w64-mingw32/include/apiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/basetsd.h \
+  D:/mingw64/x86_64-w64-mingw32/include/guiddef.h \
+  D:/mingw64/x86_64-w64-mingw32/include/string.h \
+  D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/x86intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/x86gprintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/ia32intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/adxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/bmiintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/bmi2intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cetintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cldemoteintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clflushoptintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clwbintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clzerointrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cmpccxaddintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/enqcmdintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fxsrintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/lzcntintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/lwpintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movdirintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mwaitintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mwaitxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pconfigintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/popcntintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pkuintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchiintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/raointintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rdseedintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rtmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/serializeintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sgxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tbmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tsxldtrkintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/uintrintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/waitpkgintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wbnoinvdintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsaveintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsavecintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsaveoptintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsavesintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xtestintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/hresetintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/usermsrintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/immintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xmmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/emmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pmmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tmmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/smmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wmmintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxifmaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniint8intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniint16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx2intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512cdintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bwintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512dqintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlbwintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vldqintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512ifmaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512ifmavlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmiintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmivlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vpopcntdqintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmi2intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmi2vlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vnniintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vnnivlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vpopcntdqvlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgvlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vp2intersectintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vp2intersectvlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fp16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fp16vlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/shaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sm3intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sha512intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sm4intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fmaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/f16cintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/gfniintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vaesintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vpclmulqdqintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16vlintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxneconvertintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtileintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxint8intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxbf16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxcomplexintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxavx512intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtf32intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtransposeintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxfp8intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchwintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/keylockerintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxfp16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2mediaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512mediaintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2convertintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512convertintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2bf16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512bf16intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2satcvtintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512satcvtintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2minmaxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512minmaxintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2copyintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movrsintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxmovrsintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm3dnow.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fma4intrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/ammintrin.h \
+  D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xopintrin.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack4.h \
+  D:/mingw64/x86_64-w64-mingw32/include/poppack.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack4.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack2.h \
+  D:/mingw64/x86_64-w64-mingw32/include/poppack.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack2.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack8.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack8.h \
+  D:/mingw64/x86_64-w64-mingw32/include/ktmtypes.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/apisetcconv.h \
+  D:/mingw64/x86_64-w64-mingw32/include/minwinbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/bemapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/debugapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/errhandlingapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/fibersapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/fileapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/handleapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/heapapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/ioapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/interlockedapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/jobapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/libloaderapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/memoryapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/namedpipeapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/namespaceapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/processenv.h \
+  D:/mingw64/x86_64-w64-mingw32/include/processthreadsapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/processtopologyapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/profileapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/realtimeapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/securityappcontainer.h \
+  D:/mingw64/x86_64-w64-mingw32/include/securitybaseapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/synchapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/sysinfoapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/systemtopologyapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/threadpoolapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/threadpoollegacyapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/utilapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wow64apiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winerror.h \
+  D:/mingw64/x86_64-w64-mingw32/include/fltwinerror.h \
+  D:/mingw64/x86_64-w64-mingw32/include/timezoneapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wingdi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/pshpack1.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winuser.h \
+  D:/mingw64/x86_64-w64-mingw32/include/tvout.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winnls.h \
+  D:/mingw64/x86_64-w64-mingw32/include/datetimeapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/stringapiset.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wincon.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wincontypes.h \
+  D:/mingw64/x86_64-w64-mingw32/include/consoleapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/consoleapi2.h \
+  D:/mingw64/x86_64-w64-mingw32/include/consoleapi3.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winver.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winreg.h \
+  D:/mingw64/x86_64-w64-mingw32/include/reason.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winnetwk.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wnnc.h \
+  D:/mingw64/x86_64-w64-mingw32/include/virtdisk.h \
+  D:/mingw64/x86_64-w64-mingw32/include/cderr.h \
+  D:/mingw64/x86_64-w64-mingw32/include/dde.h \
+  D:/mingw64/x86_64-w64-mingw32/include/ddeml.h \
+  D:/mingw64/x86_64-w64-mingw32/include/dlgs.h \
+  D:/mingw64/x86_64-w64-mingw32/include/lzexpand.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mmsystem.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mmsyscom.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mciapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mmiscapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mmiscapi2.h \
+  D:/mingw64/x86_64-w64-mingw32/include/playsoundapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mmeapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/timeapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/joystickapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/nb30.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpc.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcdce.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcdcep.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcnsi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcnterr.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcasync.h \
+  D:/mingw64/x86_64-w64-mingw32/include/shellapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winperf.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winsock.h \
+  D:/mingw64/x86_64-w64-mingw32/include/_bsd_types.h \
+  D:/mingw64/x86_64-w64-mingw32/include/inaddr.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_socket_types.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_fd_types.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_ip_types.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_ip_mreq1.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_xmitfile.h \
+  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wincrypt.h \
+  D:/mingw64/x86_64-w64-mingw32/include/bcrypt.h \
+  D:/mingw64/x86_64-w64-mingw32/include/ncrypt.h \
+  D:/mingw64/x86_64-w64-mingw32/include/dpapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winefs.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winscard.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wtypes.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcndr.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcnsip.h \
+  D:/mingw64/x86_64-w64-mingw32/include/rpcsal.h \
+  D:/mingw64/x86_64-w64-mingw32/include/ole2.h \
+  D:/mingw64/x86_64-w64-mingw32/include/objbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/combaseapi.h \
+  D:/mingw64/x86_64-w64-mingw32/include/wtypesbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/unknwnbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/objidlbase.h \
+  D:/mingw64/x86_64-w64-mingw32/include/cguid.h \
+  D:/mingw64/x86_64-w64-mingw32/include/objidl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/unknwn.h \
+  D:/mingw64/x86_64-w64-mingw32/include/urlmon.h \
+  D:/mingw64/x86_64-w64-mingw32/include/oleidl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/servprov.h \
+  D:/mingw64/x86_64-w64-mingw32/include/msxml.h \
+  D:/mingw64/x86_64-w64-mingw32/include/oaidl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/propidl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/oleauto.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winioctl.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winsmcrd.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winspool.h \
+  D:/mingw64/x86_64-w64-mingw32/include/prsht.h \
+  D:/mingw64/x86_64-w64-mingw32/include/commdlg.h \
+  D:/mingw64/x86_64-w64-mingw32/include/stralign.h \
+  D:/mingw64/x86_64-w64-mingw32/include/sec_api/stralign_s.h \
+  D:/mingw64/x86_64-w64-mingw32/include/winsvc.h \
+  D:/mingw64/x86_64-w64-mingw32/include/mcx.h \
+  D:/mingw64/x86_64-w64-mingw32/include/imm.h \
   D:/TheGametest/SoundManager.h \
   D:/TheGametest/DifficultySelect.h \
   D:/TheGametest/SaveSelect.h \
@@ -2840,684 +3108,1212 @@ CMakeFiles/game.dir/main.cpp.obj: D:/TheGametest/main.cpp \
   D:/TheGametest/GameUI.h
 
 
-D:/TheGametest/SoundManager.cpp:
+D:/mingw64/x86_64-w64-mingw32/include/mcx.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/fstream.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/winsvc.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++io.h:
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/stralign_s.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/fstream:
+D:/mingw64/x86_64-w64-mingw32/include/stralign.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/atomic_base.h:
+D:/mingw64/x86_64-w64-mingw32/include/commdlg.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr_atomic.h:
+D:/mingw64/x86_64-w64-mingw32/include/winspool.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/concurrence.h:
+D:/mingw64/x86_64-w64-mingw32/include/winioctl.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/allocated_ptr.h:
+D:/mingw64/x86_64-w64-mingw32/include/propidl.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr.h:
+D:/mingw64/x86_64-w64-mingw32/include/oaidl.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/align.h:
+D:/mingw64/x86_64-w64-mingw32/include/msxml.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_raw_storage_iter.h:
+D:/mingw64/x86_64-w64-mingw32/include/objidl.h:
 
-D:/TheGametest/Player.h:
+D:/mingw64/x86_64-w64-mingw32/include/cguid.h:
 
-D:/TheGametest/Player.cpp:
+D:/mingw64/x86_64-w64-mingw32/include/objidlbase.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iomanip:
+D:/mingw64/x86_64-w64-mingw32/include/combaseapi.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/sstream.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/rpcsal.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/sstream:
+D:/mingw64/x86_64-w64-mingw32/include/rpcnsip.h:
 
-D:/TheGametest/GameUI.cpp:
+D:/mingw64/x86_64-w64-mingw32/include/rpcndr.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/istream.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/wtypes.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/istream:
+D:/mingw64/x86_64-w64-mingw32/include/winefs.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/riemann_zeta.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_wsadata.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_laguerre.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_ip_mreq1.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/hypergeometric.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_ip_types.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/exp_integral.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_fd_types.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/ell_integral.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_socket_types.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/beta_function.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/inaddr.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/bessel_function.tcc:
+D:/mingw64/x86_64-w64-mingw32/include/_bsd_types.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/limits:
+D:/mingw64/x86_64-w64-mingw32/include/shellapi.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/specfun.h:
+D:/mingw64/x86_64-w64-mingw32/include/rpcasync.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundFileWriter.hpp:
+D:/mingw64/x86_64-w64-mingw32/include/rpcnterr.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/memory:
+D:/mingw64/x86_64-w64-mingw32/include/rpcnsi.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundFileReader.hpp:
+D:/mingw64/x86_64-w64-mingw32/include/rpc.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundFileFactory.inl:
+D:/mingw64/x86_64-w64-mingw32/include/nb30.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundFileFactory.hpp:
+D:/mingw64/x86_64-w64-mingw32/include/timeapi.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundRecorder.hpp:
+D:/mingw64/x86_64-w64-mingw32/include/mmeapi.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundBufferRecorder.hpp:
+D:/mingw64/x86_64-w64-mingw32/include/playsoundapi.h:
 
-D:/TheGametest/SaveSelect.h:
+D:/mingw64/x86_64-w64-mingw32/include/mmiscapi2.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_multiset.h:
+D:/mingw64/x86_64-w64-mingw32/include/mmiscapi.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_set.h:
+D:/mingw64/x86_64-w64-mingw32/include/mciapi.h:
 
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/set:
+D:/mingw64/x86_64-w64-mingw32/include/mmsystem.h:
 
-D:/SFML-2.6.2/include/SFML/Audio/SoundBuffer.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio/OutputSoundFile.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio/SoundStream.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio/Export.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio/InputSoundFile.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio.hpp:
-
-D:/SFML-2.6.2/include/SFML/Audio/SoundSource.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/enable_special_members.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hashtable_policy.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hashtable.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/std_function.h:
-
-D:/TheGametest/EnemyBullet.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iostream:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/functional_hash.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/concept_check.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_construct.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/modified_bessel_func.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_string.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/initializer_list:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/string_view.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/refwrap.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/_timeval.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/syslimits.h:
-
-D:/SFML-2.6.2/include/SFML/Audio/Listener.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/concepts:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/utility.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/vadefs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/string_conversions.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward/binders.h:
-
-D:/TheGametest/PlayerBullet.cpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/pstl_config.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/memoryfwd.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cxxabi_forced.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++allocator.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/glue_memory_defs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tuple:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception_ptr.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream_insert.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/RenderWindow.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/atomic_lockfree_defines.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/stdlib.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uses_allocator.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h:
-
-D:/SFML-2.6.2/include/SFML/Window/WindowBase.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Clock.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/pthread_signal.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/corecrt_startup.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/malloc.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/process.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/limits.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/invoke.h:
-
-D:/TheGametest/Boss.cpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/sys/types.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/aligned_buffer.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/functexcept.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uniform_int_dist.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/debug/debug.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/algorithmfwd.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/gthr.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/quoted_string.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hash_bytes.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ios_base.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cctype:
-
-D:/TheGametest/PlayerBullet.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/alloc_traits.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/time.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/functional:
-
-D:/mingw64/x86_64-w64-mingw32/include/sched.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/signal.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cwchar:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/stdexcept:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/gamma.tcc:
-
-D:/SFML-2.6.2/include/SFML/System/Vector2.inl:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/atomicity.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ostream:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator_base_funcs.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h:
-
-D:/TheGametest/SaveSelect.cpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/typeinfo:
-
-D:/SFML-2.6.2/include/SFML/Graphics/RectangleShape.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_pair.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/pthread_unistd.h:
-
-D:/TheGametest/DifficultySelect.h:
-
-D:/SFML-2.6.2/include/SFML/System.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/locale.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_function.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h:
-
-D:/SFML-2.6.2/include/SFML/Audio/Sound.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/NonCopyable.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/postypes.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/stdint.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/move.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/corecrt.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Vertex.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Err.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stream_iterator.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/unordered_map.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_uninitialized.h:
-
-D:/SFML-2.6.2/include/SFML/Window.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/pthread_compat.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stringfwd.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/View.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/VertexArray.hpp:
-
-D:/SFML-2.6.2/include/SFML/Config.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Glsl.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cwctype:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/range_access.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/version.h:
-
-D:/TheGametest/BombEffect.cpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Clipboard.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Thread.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bit:
-
-D:/TheGametest/main.cpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/numeric_traits.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/nested_exception.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/requires_hosted.h:
-
-D:/SFML-2.6.2/include/SFML/System/Time.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/debug/assertions.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/gthr-default.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cmath:
-
-D:/TheGametest/SoundManager.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm_malloc.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/wctype.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/charconv.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/RenderStates.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Export.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Cursor.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/vector.tcc:
-
-D:/mingw64/x86_64-w64-mingw32/include/stddef.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cerrno:
-
-D:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h:
-
-D:/SFML-2.6.2/include/SFML/Window/VideoMode.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/string:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Rect.inl:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ptr_traits.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/exception:
-
-D:/TheGametest/EnemyBullet.cpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cxxabi_init_exception.h:
-
-D:/SFML-2.6.2/include/SFML/System/ThreadLocal.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Vector3.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cpp_type_traits.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h:
-
-D:/SFML-2.6.2/include/SFML/Audio/Music.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_classes.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/char_traits.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/legendre_function.tcc:
-
-D:/SFML-2.6.2/include/SFML/System/Vector2.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/swprintf.inl:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_algobase.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator_base_types.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception.h:
-
-D:/SFML-2.6.2/include/SFML/System/Export.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h:
-
-D:/SFML-2.6.2/include/SFML/System/MemoryInputStream.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/new_allocator.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/ctype.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Transformable.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/alloc_traits.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ios:
-
-D:/SFML-2.6.2/include/SFML/System/ThreadLocalPtr.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Image.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_multimap.h:
-
-D:/TheGametest/GameUI.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/string_view:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iosfwd:
-
-D:/SFML-2.6.2/include/SFML/System/Utf.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/pthread.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/new:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Color.hpp:
-
-D:/TheGametest/BombEffect.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/special_function_util.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/type_traits:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/compare:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/time_members.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/localefwd.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/predefined_ops.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/clocale:
-
-D:/SFML-2.6.2/include/SFML/System/Vector3.inl:
-
-D:/mingw64/x86_64-w64-mingw32/include/pthread_time.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/algorithm:
-
-D:/mingw64/x86_64-w64-mingw32/include/stdio.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/std_abs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr_base.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/atomic_word.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uses_allocator_args.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Font.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstdio:
-
-D:/SFML-2.6.2/include/SFML/Audio/AlResource.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstdlib:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/memory_resource.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstddef:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/system_error:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_ios.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_classes.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/error_constants.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/streambuf:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/streambuf.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/unique_ptr.h:
-
-D:/SFML-2.6.2/include/SFML/Window/Event.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/streambuf_iterator.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Sprite.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_ios.tcc:
-
-D:/SFML-2.6.2/include/SFML/System/FileInputStream.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Context.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/InputStream.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Keyboard.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/VertexBuffer.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Lock.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Mutex.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/Sleep.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_algo.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/array:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception_defines.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Shader.hpp:
-
-D:/TheGametest/DifficultySelect.cpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_heap.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_tempbuf.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++locale.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/glue_algorithm_defs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/stdlib.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/execution_defs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/locale:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets_nonio.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ctime:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/codecvt.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets_nonio.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_conv.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_vector.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward/auto_ptr.h:
-
-D:/SFML-2.6.2/include/SFML/System/Utf.inl:
-
-D:/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iterator:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_tree.h:
-
-D:/SFML-2.6.2/include/SFML/System/String.inl:
-
-D:/SFML-2.6.2/include/SFML/System/Thread.inl:
-
-D:/TheGametest/Animation.h:
-
-D:/SFML-2.6.2/include/SFML/System/ThreadLocalPtr.inl:
-
-D:/SFML-2.6.2/include/SFML/Window/Sensor.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Export.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Joystick.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/GlResource.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/ContextSettings.hpp:
-
-D:/mingw64/x86_64-w64-mingw32/include/_mingw.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_string.tcc:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h:
-
-D:/SFML-2.6.2/include/SFML/Window/Mouse.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/unordered_map:
-
-D:/SFML-2.6.2/include/SFML/Window/Window.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/Touch.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/vector:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/basic_file.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/crtdefs.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_bvector.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/wchar.h:
-
-D:/SFML-2.6.2/include/SFML/Window/Vulkan.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_hermite.tcc:
-
-D:/SFML-2.6.2/include/SFML/Window/WindowStyle.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Shape.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/BlendMode.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/CircleShape.hpp:
-
-D:/SFML-2.6.2/include/SFML/System/String.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Drawable.hpp:
-
-D:/SFML-2.6.2/include/SFML/Window/WindowHandle.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Transform.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Rect.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/PrimitiveType.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/map:
-
-D:/mingw64/x86_64-w64-mingw32/include/errno.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/ConvexShape.hpp:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Glyph.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/node_handle.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Texture.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_map.h:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/erase_if.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/math.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/RenderTarget.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/allocator.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/RenderTexture.hpp:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/type_traits.h:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Glsl.inl:
-
-D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream.tcc:
-
-D:/SFML-2.6.2/include/SFML/Graphics/Text.hpp:
+D:/TheGametest/Boss.h:
 
 D:/mingw64/x86_64-w64-mingw32/include/limits.h:
 
-D:/TheGametest/Boss.h:
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream.tcc:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Glsl.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/lwpintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/RenderTexture.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/allocator.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/waitpkgintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/erase_if.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_xmitfile.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_map.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Texture.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/node_handle.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Glyph.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/errno.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/map:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/shaintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/rpcdce.h:
+
+D:/SFML-2.6.2/include/SFML/Window/WindowHandle.hpp:
+
+D:/SFML-2.6.2/include/SFML/Graphics/CircleShape.hpp:
+
+D:/SFML-2.6.2/include/SFML/Graphics/BlendMode.hpp:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Shape.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/WindowStyle.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_hermite.tcc:
+
+D:/SFML-2.6.2/include/SFML/Window/Vulkan.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/wchar.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_bvector.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/crtdefs.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/vector:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsaveoptintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Window/Touch.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Mouse.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtileintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Window/GlResource.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Joystick.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Export.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Sensor.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/ThreadLocalPtr.inl:
+
+D:/TheGametest/Animation.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/mmsyscom.h:
+
+D:/SFML-2.6.2/include/SFML/System/Thread.inl:
+
+D:/mingw64/x86_64-w64-mingw32/include/wtypesbase.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/type_traits.h:
+
+D:/SFML-2.6.2/include/SFML/System/String.inl:
+
+D:/mingw64/x86_64-w64-mingw32/include/servprov.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iterator:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_vector.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_conv.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets_nonio.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ctime:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xmmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cmpccxaddintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/execution_defs.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/stdlib.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/glue_algorithm_defs.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++locale.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winperf.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_heap.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Drawable.hpp:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Shader.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception_defines.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_algo.h:
+
+D:/SFML-2.6.2/include/SFML/System/Mutex.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/Lock.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sha512intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/fltwinerror.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/ncrypt.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/VertexBuffer.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Keyboard.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/InputStream.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/FileInputStream.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/winbase.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_ios.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets.tcc:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Sprite.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/tvout.h:
+
+D:/SFML-2.6.2/include/SFML/Window/Event.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/unique_ptr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/streambuf:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/error_constants.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_classes.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/system_error:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rtmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstddef:
+
+D:/TheGametest/DifficultySelect.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstdlib:
+
+D:/SFML-2.6.2/include/SFML/Audio/AlResource.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/winnls.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cstdio:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Font.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uses_allocator_args.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Text.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/atomic_word.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr_base.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/std_abs.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/stdio.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/algorithm:
+
+D:/mingw64/x86_64-w64-mingw32/include/pthread_time.h:
+
+D:/SFML-2.6.2/include/SFML/System/Vector3.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/clocale:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/localefwd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/x86gprintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmivlintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/poppack.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/compare:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/predefined_ops.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/type_traits:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/special_function_util.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mwaitxintrin.h:
+
+D:/TheGametest/BombEffect.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/virtdisk.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pthread.h:
+
+D:/SFML-2.6.2/include/SFML/System/Utf.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/wincrypt.h:
+
+D:/TheGametest/GameUI.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_multimap.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmi2intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/joystickapi.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Image.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/ThreadLocalPtr.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/prsht.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/alloc_traits.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Transformable.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/ctype.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/imm.h:
+
+D:/SFML-2.6.2/include/SFML/System/MemoryInputStream.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fp16intrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Rect.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h:
+
+D:/SFML-2.6.2/include/SFML/System/Export.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsavesintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/ia32intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pmmintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/swprintf.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512bf16intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/legendre_function.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/char_traits.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/RenderTarget.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wbnoinvdintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_classes.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winnetwk.h:
+
+D:/SFML-2.6.2/include/SFML/System/Vector3.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cxxabi_init_exception.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ptr_traits.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Rect.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/string:
+
+D:/SFML-2.6.2/include/SFML/Window/VideoMode.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16vlintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cerrno:
+
+D:/mingw64/x86_64-w64-mingw32/include/stddef.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/vector.tcc:
+
+D:/SFML-2.6.2/include/SFML/Window/Cursor.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/urlmon.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Export.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/RenderStates.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/charconv.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxavx512intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/wctype.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm_malloc.h:
+
+D:/TheGametest/SoundManager.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/objbase.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cmath:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/gthr-default.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/codecvt.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/debug/assertions.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/requires_hosted.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/unordered_map:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/nested_exception.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/lzcntintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/numeric_traits.h:
+
+D:/TheGametest/main.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_algobase.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bit:
+
+D:/mingw64/x86_64-w64-mingw32/include/unknwn.h:
+
+D:/SFML-2.6.2/include/SFML/System/Thread.hpp:
+
+D:/SFML-2.6.2/include/SFML/Window/Clipboard.hpp:
+
+D:/TheGametest/BombEffect.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/version.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movrsintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/range_access.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cwctype:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Glsl.hpp:
+
+D:/SFML-2.6.2/include/SFML/System/Vector2.hpp:
+
+D:/SFML-2.6.2/include/SFML/Config.hpp:
+
+D:/SFML-2.6.2/include/SFML/Graphics/VertexArray.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/apiset.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/time_members.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_unicode.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stringfwd.h:
+
+D:/SFML-2.6.2/include/SFML/Window.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_uninitialized.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stream_iterator.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Vertex.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/corecrt.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/move.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/stdint.h:
+
+D:/SFML-2.6.2/include/SFML/System/String.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/postypes.h:
+
+D:/SFML-2.6.2/include/SFML/System/NonCopyable.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio/Sound.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_function.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/raointintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/locale.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx2intrin.h:
+
+D:/TheGametest/DifficultySelect.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pthread_unistd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/RectangleShape.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchiintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/locale_facets_nonio.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/typeinfo:
+
+D:/TheGametest/SaveSelect.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fxsrintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/oleidl.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/processtopologyapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/basetsd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator_base_funcs.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ostream:
+
+D:/SFML-2.6.2/include/SFML/System/Vector2.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/gamma.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm3dnow.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/stdexcept:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tsxldtrkintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/ConvexShape.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cwchar:
+
+D:/mingw64/x86_64-w64-mingw32/include/signal.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/rpcdcep.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/functional:
+
+D:/mingw64/x86_64-w64-mingw32/include/time.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/alloc_traits.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vpopcntdqintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/cctype:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ios_base.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hash_bytes.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/gthr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward/auto_ptr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/memory_resource.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/algorithmfwd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vp2intersectvlintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/debug/debug.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uniform_int_dist.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/functexcept.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/aligned_buffer.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2mediaintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/threadpoollegacyapiset.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sys/types.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/new_allocator.h:
+
+D:/TheGametest/Boss.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/invoke.h:
+
+D:/SFML-2.6.2/include/SFML/Window/Window.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/limits.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/malloc.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2copyintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/corecrt_startup.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/adxintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bwintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pthread_signal.h:
+
+D:/SFML-2.6.2/include/SFML/Window/WindowBase.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/unknwnbase.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/stdlib.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/atomic_lockfree_defines.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmiintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sal.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxmovrsintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/RenderWindow.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/ostream_insert.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/exception_ptr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_pair.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tuple:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/f16cintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++allocator.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/uses_allocator.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cxxabi_forced.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iosfwd:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/memoryfwd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512ifmavlintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Window/ContextSettings.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fmaintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/pstl_config.h:
+
+D:/TheGametest/PlayerBullet.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_string.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator_base_types.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniint16intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winsock.h:
+
+D:/TheGametest/PlayerBullet.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward/binders.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/string_conversions.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxint8intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/vadefs.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/locale:
+
+D:/SFML-2.6.2/include/SFML/Window/Context.hpp:
+
+D:/TheGametest/EnemyBullet.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/rdseedintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/math.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/utility.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winreg.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/concepts:
+
+D:/mingw64/x86_64-w64-mingw32/include/handleapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/interlockedapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/wingdi.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/Listener.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/winscard.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/syslimits.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/_timeval.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/unordered_map.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pshpack2.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/string_view.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/initializer_list:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_string.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/modified_bessel_func.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_construct.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/quoted_string.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/concept_check.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/basic_file.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/functional_hash.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iostream:
+
+D:/TheGametest/EnemyBullet.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/std_function.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winnt.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hashtable.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/hashtable_policy.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtf32intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/new:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/enable_special_members.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/oleauto.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundSource.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio/InputSoundFile.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio/Export.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/excpt.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/stdarg.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/fibersapi.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundStream.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio/OutputSoundFile.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pkuintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/set:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_set.h:
+
+D:/SFML-2.6.2/include/SFML/System/Sleep.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/enqcmdintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_multiset.h:
+
+D:/TheGametest/SaveSelect.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundBufferRecorder.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/movdirintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pthread_compat.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/fma4intrin.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundRecorder.hpp:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundFileFactory.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/reason.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundFileFactory.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512convertintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sgxintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/ole2.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/array:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundFileReader.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/memory:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundFileWriter.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/limits:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/bessel_function.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/beta_function.tcc:
+
+D:/mingw64/x86_64-w64-mingw32/include/timezoneapi.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/ell_integral.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/exp_integral.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/hypergeometric.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/poly_laguerre.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/tr1/riemann_zeta.tcc:
+
+D:/SFML-2.6.2/include/SFML/System/Utf.inl:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxcomplexintrin.h:
+
+D:/SFML-2.6.2/include/SFML/System/ThreadLocal.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/istream:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxifmaintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/istream.tcc:
+
+D:/SFML-2.6.2/include/SFML/System.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512ifmaintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/atomicity.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/ammintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/sstream:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/sstream.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/iomanip:
+
+D:/TheGametest/Player.cpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/sched.h:
+
+D:/TheGametest/Player.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_raw_storage_iter.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/align.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/specstrings.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vbmi2vlintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/process.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/allocated_ptr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/serializeintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Color.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sm4intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/string_view:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ext/concurrence.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr_atomic.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winsmcrd.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/atomic_base.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/fstream:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/usermsrintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_iterator.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/shared_ptr.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32/bits/c++io.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/refwrap.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/fstream.tcc:
+
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/namedpipeapi.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsavecintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/stringapiset.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/windows.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/cpp_type_traits.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sdkddkver.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h:
+
+D:/TheGametest/SoundManager.cpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/_mingw_stdarg.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/PrimitiveType.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512minmaxintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/specfun.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/windef.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winapifamily.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/minwindef.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/concurrencysal.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/driverspecs.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/guiddef.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/string.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/x86intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/debugapi.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/bmiintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/bmi2intrin.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/SoundBuffer.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cetintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/cldemoteintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clflushoptintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/hresetintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clwbintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/ioapiset.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/clzerointrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mwaitintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/wnnc.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/pconfigintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/wincontypes.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/popcntintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tbmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/uintrintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xsaveintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xtestintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/immintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/streambuf.tcc:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/emmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/tmmintrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/Transform.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/smmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/sm3intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/wmmintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxvnniint8intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512cdintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/fileapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512dqintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vlbwintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vldqintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vnniintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vnnivlintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vpopcntdqvlintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/bcrypt.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/ios:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bitalgvlintrin.h:
+
+D:/SFML-2.6.2/include/SFML/System/Time.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512vp2intersectintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512fp16vlintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/gfniintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vaesintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/vpclmulqdqintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx512bf16intrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512mediaintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avxneconvertintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxbf16intrin.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics/View.hpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxtransposeintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxfp8intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h:
+
+D:/TheGametest/GameUI.cpp:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/prfchwintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/_wsa_errnos.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/keylockerintrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pshpack4.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2convertintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2bf16intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/lzexpand.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2satcvtintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2-512satcvtintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/avx10_2minmaxintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/xopintrin.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_tree.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pshpack8.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/basic_ios.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/amxfp16intrin.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/ktmtypes.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/apisetcconv.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winuser.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/minwinbase.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/bemapiset.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/errhandlingapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/heapapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/libloaderapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/memoryapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/pshpack1.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/namespaceapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/processenv.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/processthreadsapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/profileapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/wincon.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/streambuf_iterator.h:
+
+D:/SFML-2.6.2/include/SFML/System/Clock.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/realtimeapiset.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/dpapi.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/exception:
+
+D:/mingw64/x86_64-w64-mingw32/include/securitybaseapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/synchapi.h:
+
+D:/SFML-2.6.2/include/SFML/Audio/Music.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/sysinfoapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/systemtopologyapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/threadpoolapiset.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/utilapiset.h:
+
+D:/SFML-2.6.2/include/SFML/System/Err.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/wow64apiset.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/bits/stl_tempbuf.h:
+
+D:/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/pstl/glue_memory_defs.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/consoleapi3.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/ddeml.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/jobapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winerror.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/datetimeapi.h:
+
+D:/SFML-2.6.2/include/SFML/Graphics.hpp:
+
+D:/mingw64/x86_64-w64-mingw32/include/consoleapi.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/consoleapi2.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/winver.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/cderr.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/dde.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/securityappcontainer.h:
+
+D:/mingw64/x86_64-w64-mingw32/include/dlgs.h:

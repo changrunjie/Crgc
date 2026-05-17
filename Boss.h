@@ -22,7 +22,9 @@ enum class BossAnimState {
     RIGHT,
     MOVE_LEFT,
     MOVE_RIGHT,
-    MOVE_FORWARD
+    MOVE_FORWARD,
+    ATTACK,
+    HIT
 };
 
 // ---- 攻击阶段 ----
@@ -34,6 +36,7 @@ struct AttackPhase {
     float bulletInterval;       // 弹幕发射间隔
     int bulletCountPerWave;     // 每波弹幕数量
     float spreadAngle;         // 扇形展开角度
+    float rotSpeed;            // 旋转速度（用于旋转弹幕）
     bool isSpellCard;           // 是否为符卡（需要全部躲避）
 };
 
@@ -58,6 +61,16 @@ public:
     float getHpPercent() const { return static_cast<float>(m_hp) / static_cast<float>(m_maxHp); }
     int getHp() const { return m_hp; }
     int getMaxHp() const { return m_maxHp; }
+
+    // 存档恢复用
+    void setHp(int hp) { m_hp = hp; }
+    void setPosition(float x, float y) { m_sprite.setPosition(x, y); }
+    BossState getState() const { return m_state; }
+    void setState(BossState state) { m_state = state; }
+
+    // 动画控制
+    void playAttackAnim();
+    void playHitAnim();
 
 private:
     sf::Texture const* m_texture;
@@ -88,7 +101,7 @@ private:
 
     // ---- 动画系统 ----
     std::map<std::string, Animation> m_animations;
-    std::string m_currentAnimName = "idle";
+    std::string m_currentAnimName = "idle";  // 默认待机动画
     float m_animTimer = 0.f;
     int m_currentFrameIndex = 0;
     bool m_animFinished = false;
@@ -126,6 +139,7 @@ private:
     void patternCombo(sf::Vector2f playerPos, EnemyBulletManager* bulletManager);         // 12: 组合弹幕
     void patternSpiral(sf::Vector2f playerPos, EnemyBulletManager* bulletManager);         // 13: 螺旋弹幕
     void patternDenseFan(sf::Vector2f playerPos, EnemyBulletManager* bulletManager);      // 14: 密集扇形
+    void patternDoubleCircleRotating(sf::Vector2f playerPos, EnemyBulletManager* bulletManager); // 15: 双圈反向旋转
 };
 
 // ---- Boss管理器 ----
@@ -145,6 +159,7 @@ public:
     void update(float deltaTime, sf::Vector2f playerPos, EnemyBulletManager* bulletManager);
     void render(sf::RenderWindow& window);
     void checkPlayerBullets(const PlayerBullet* playerBullets, int bulletCount, float playerBulletRadius);
+    void restore(int hp, int maxHp, float x, float y, BossState state);
     void clearAll();
     bool hasAliveBoss() const;
     int getBossCount() const { return static_cast<int>(m_bosses.size()); }

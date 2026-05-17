@@ -9,6 +9,8 @@ Player::Player() {
 
     m_sprite.setTexture(m_texture);
     m_sprite.setScale(2.f, 2.f);
+    // 立即设置纹理区域，防止闪烁
+    m_sprite.setTextureRect(sf::IntRect(0, 0, 32, 48));
 
     // ---- 初始化生命和符卡 ----
     m_life = 3;   // 初始3条命
@@ -442,22 +444,23 @@ void Player::update(float deltaTime, const sf::Vector2u& windowSize) {
 }
 
 void Player::draw(sf::RenderWindow& window) {
-    // 无敌闪烁效果
-    if (m_invincibleTimer > 0.f) {
-        // 闪烁：每0.1秒切换一次可见性
-        if (static_cast<int>(m_invincibleTimer * 10) % 2 == 0) {
-            return;  // 不可见时直接返回
-        }
-    }
-
-    // 绘制弹幕
+    // 绘制弹幕（不受玩家闪烁影响）
     m_bulletManager->Render(window);
 
     // 绘制符卡效果
     m_bombSystem.draw(window);
 
-    // 绘制玩家
-    window.draw(m_sprite);
+    // 无敌闪烁效果（只影响玩家本体）
+    if (m_invincibleTimer > 0.f) {
+        // 闪烁：每0.1秒切换一次可见性
+        if (static_cast<int>(m_invincibleTimer * 10) % 2 == 0) {
+            // 只跳过玩家本体绘制，弹幕继续绘制
+        } else {
+            window.draw(m_sprite);
+        }
+    } else {
+        window.draw(m_sprite);
+    }
 
     // 绘制判定点（focus模式时显示红色小圆圈）
     if (m_isFocused) {

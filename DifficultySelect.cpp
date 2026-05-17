@@ -10,7 +10,6 @@ DifficultyParams getLunaticParams() { return {1.3f, 1.5f, 2, 1}; }
 // ---- Layout constants ----
 static constexpr float SLOT_Y[DIFFICULTY_COUNT] = { 200.f, 360.f, 520.f, 680.f }; // 难度选项Y位置
 static constexpr float INFO_OFFSET_Y = 50.f;  // 说明文字在选项下方偏移（50px间距）
-static constexpr float SCREEN_CENTER_X = 640.f; // 窗口总宽度1280的水平居中
 
 static const char* NAMES[DIFFICULTY_COUNT]      = { "EASY", "MEDIUM", "HARD", "LUNATIC" };
 static const wchar_t* SUBTITLES[DIFFICULTY_COUNT] = {
@@ -63,6 +62,10 @@ void DifficultySelect::reset() {
     }
     m_names[0].setFillColor(sf::Color::Yellow);
     m_arrowTimer = 0.f;
+}
+
+void DifficultySelect::setWindowSize(float size) {
+    m_centerX = size / 2.f;  // 窗口中心X坐标
 }
 
 int DifficultySelect::handleEvent(const sf::Event& event) {
@@ -122,24 +125,21 @@ void DifficultySelect::update(float deltaTime) {
         }
     }
 
-    // Update highlight box - 固定高度110px，完全包裹难度文字+说明文字
+    // Update highlight box - 动态高度，完全包裹难度文字+说明文字
     sf::FloatRect nameBounds = m_names[m_selected].getLocalBounds();
     sf::FloatRect subBounds = m_subtitles[m_selected].getLocalBounds();
     float totalWidth = std::max(nameBounds.width, subBounds.width) + 40.f;
-    float totalHeight = 110.f;  // 固定高度110px
+    float totalHeight = nameBounds.height + INFO_OFFSET_Y + subBounds.height + 20.f;  // 动态高度
     m_highlight.setSize(sf::Vector2f(totalWidth, totalHeight));
     m_highlight.setOrigin(totalWidth / 2.f, totalHeight / 2.f);
 
-    // Highlight box follows selection smoothly
-    // 框中心位于：难度Y + 文字总高度/2，使框完全包裹文字
-    float textCenterY = SLOT_Y[m_selected] + (nameBounds.height + INFO_OFFSET_Y + subBounds.height) / 2.f;
-    sf::Vector2f hlPos = m_highlight.getPosition();
-    m_highlight.setPosition(SCREEN_CENTER_X, hlPos.y + (textCenterY - hlPos.y) * 0.2f);
+    // 正确计算：两个文字中心的平均值，立即设置位置
+    float textCenterY = SLOT_Y[m_selected] + INFO_OFFSET_Y / 2.f;
+    m_highlight.setPosition(m_centerX, textCenterY);
 
-    // Arrow wobble animation
+    // Arrow wobble animation - 跟随高亮框Y位置
     m_arrowTimer += deltaTime * 8.f;
-    float arrowY = SLOT_Y[m_selected];
-    m_arrow.setPosition(SCREEN_CENTER_X - totalWidth / 2.f - 30.f, arrowY);
+    m_arrow.setPosition(m_centerX - totalWidth / 2.f - 30.f, textCenterY);
     m_arrow.setScale(1.f + std::sin(m_arrowTimer) * 0.15f, 1.f + std::sin(m_arrowTimer) * 0.15f);
 }
 
@@ -151,13 +151,13 @@ void DifficultySelect::draw(sf::RenderWindow& window) {
         // 难度选项文字：水平居中
         sf::FloatRect nameBounds = m_names[i].getLocalBounds();
         m_names[i].setOrigin(nameBounds.width / 2.f, nameBounds.height / 2.f);
-        m_names[i].setPosition(SCREEN_CENTER_X, slotY);
+        m_names[i].setPosition(m_centerX, slotY);
         window.draw(m_names[i]);
 
         // 说明文字：在选项下方40像素，水平居中
         sf::FloatRect subBounds = m_subtitles[i].getLocalBounds();
         m_subtitles[i].setOrigin(subBounds.width / 2.f, subBounds.height / 2.f);
-        m_subtitles[i].setPosition(SCREEN_CENTER_X, slotY + INFO_OFFSET_Y);
+        m_subtitles[i].setPosition(m_centerX, slotY + INFO_OFFSET_Y);
         window.draw(m_subtitles[i]);
     }
 

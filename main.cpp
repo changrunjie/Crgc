@@ -5,6 +5,8 @@
 #include <iostream>
 #include <array>
 #include <cmath>
+#include <windows.h>
+#include <imm.h>
 #include "SoundManager.h"
 #include "DifficultySelect.h"
 #include "SaveSelect.h"
@@ -12,6 +14,18 @@
 #include "GameUI.h"
 #include "EnemyBullet.h"
 #include "Boss.h"
+
+// 切换到英文输入法
+void setEnglishInputMethod() {
+    HWND hwnd = GetForegroundWindow();
+    if (hwnd) {
+        HIMC hIMC = ImmGetContext(hwnd);
+        if (hIMC) {
+            ImmSetOpenStatus(hIMC, FALSE);
+            ImmReleaseContext(hwnd, hIMC);
+        }
+    }
+}
 
 int main() {
     // 获取屏幕分辨率
@@ -82,9 +96,11 @@ int main() {
 
     // 难度选择页面
     DifficultySelect difficultySelect(font);
+    difficultySelect.setWindowSize(windowSize);
 
     // 存档选择页面
     SaveSelect saveSelect(font);
+    saveSelect.setWindowSize(windowSize);
 
     // 当前难度参数
     DifficultyParams currentDifficultyParams = getEasyParams();
@@ -100,7 +116,7 @@ int main() {
     std::array<std::string, OPTION_COUNT> menuLabels = {"START", "CONTINUE", "SOUND", "EXIT"};
 
     // 菜单统一居中
-    const float MENU_CENTER_X = 480.f;  // 居中X坐标
+    const float MENU_CENTER_X = windowSize / 2.f;  // 窗口中心X坐标
     const float MENU_START_Y = 380.f;    // 起始Y坐标
     const float MENU_SPACING = 100.f;    // 选项间距
 
@@ -427,9 +443,13 @@ int main() {
                     currentGameData.progress = 0;
                     currentGameData.lives = currentDifficultyParams.starting_lives;
                     currentGameData.bombs = currentDifficultyParams.starting_bombs;
+                    currentGameData.playerPosX = GAME_WIDTH / 2.f;
+                    currentGameData.playerPosY = GAME_HEIGHT - 100.f;
+                    currentGameData.bossCount = 0;
                     saveToFile(currentGameData, getSavePath(0));
                     currentSaveSlot = 0;
                     state = 1;
+                    setEnglishInputMethod();
 
                     // 重置游戏状态
                     player.resetPlayerState();
@@ -491,14 +511,35 @@ int main() {
                     currentGameData = loaded;
                     currentSaveSlot = saveSelect.getSelectedSlot();
                     state = 1;
+                    setEnglishInputMethod();
 
                     // 重置游戏状态
                     player.resetPlayerState();
+                    // 同步存档的life和bombs到Player
+                    player.setLife(currentGameData.lives);
+                    player.setBombs(currentGameData.bombs);
+                    // 恢复玩家位置
+                    player.setPosition(currentGameData.playerPosX, currentGameData.playerPosY);
                     enemyBulletManager.clearAll();
                     bossManager.clearAll();
-                    gamePhase = PHASE_GAME;
-                    bossSpawnTimer = 5.f;
-                    bossSpawned = false;
+                    // 恢复Boss状态
+                    for (int i = 0; i < currentGameData.bossCount; ++i) {
+                        bossManager.restore(
+                            currentGameData.bossHp[i],
+                            currentGameData.bossMaxHp[i],
+                            currentGameData.bossPosX[i],
+                            currentGameData.bossPosY[i],
+                            static_cast<BossState>(currentGameData.bossState[i])
+                        );
+                    }
+                    // 根据Boss状态设置游戏阶段
+                    if (currentGameData.bossCount > 0) {
+                        bossSpawned = true;
+                        gamePhase = PHASE_BOSS;
+                    } else {
+                        bossSpawned = false;
+                        gamePhase = PHASE_GAME;
+                    }
                     gameUI.getStats().life = player.getLife();
                     gameUI.getStats().bombs = player.getBombs();
                     gameUI.getStats().difficulty = currentGameData.difficulty;
@@ -549,10 +590,16 @@ int main() {
                 }
             }
 
-            // 高亮框跟随（居中跟随）
+            // 高亮框跟随（居中跟随）- 动态调整大小以匹配选中项文字
             float targetY = MENU_START_Y + static_cast<int>(selected) * MENU_SPACING;
             sf::Vector2f hlPos = menuHighlight.getPosition();
             menuHighlight.setPosition(MENU_CENTER_X, hlPos.y + (targetY - hlPos.y) * 0.2f);
+            // 动态调整高亮框宽度以匹配选中项文字
+            sf::FloatRect selectedBounds = menuItems[selected].text.getLocalBounds();
+            float newWidth = selectedBounds.width + 40.f;  // 左右各加20px padding
+            float newHeight = 60.f;
+            menuHighlight.setSize(sf::Vector2f(newWidth, newHeight));
+            menuHighlight.setOrigin(newWidth / 2.f, newHeight / 2.f);
 
             // 箭头跟随并抖动（居中跟随）
             arrowTimer += dt * 8.f;
@@ -574,6 +621,33 @@ int main() {
 
             // 同步Player HP（每条命视为100HP）
             gameUI.setPlayerHp(player.getLife() * 100, 500);
+
+            // 同步玩家状态到存档数据
+            currentGameData.lives = player.getLife();
+            currentGameData.bombs = player.getBombs();
+            currentGameData.playerPosX = player.getPosition().x;
+            currentGameData.playerPosY = player.getPosition().y;
+
+            // 进度：基于Boss HP百分比计算
+            if (bossManager.hasAliveBoss()) {
+                Boss* boss = bossManager.getBoss(0);
+                if (boss) {
+                    currentGameData.progress = static_cast<int>(100.f * (1.f - boss->getHpPercent()));
+                }
+            }
+
+            // 同步Boss状态到存档
+            currentGameData.bossCount = bossManager.getBossCount();
+            for (int i = 0; i < currentGameData.bossCount; ++i) {
+                Boss* boss = bossManager.getBoss(i);
+                if (boss) {
+                    currentGameData.bossHp[i] = boss->getHp();
+                    currentGameData.bossMaxHp[i] = boss->getMaxHp();
+                    currentGameData.bossPosX[i] = boss->getPosition().x;
+                    currentGameData.bossPosY[i] = boss->getPosition().y;
+                    currentGameData.bossState[i] = static_cast<int>(boss->getState());
+                }
+            }
 
             // 获取玩家位置
             sf::Vector2f playerPos = player.getHitboxCenter();

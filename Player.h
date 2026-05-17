@@ -30,13 +30,14 @@ public:
     static constexpr float PLAYER_HALF_WIDTH = 16.0f;
 
     // 判定点（用于碰撞检测）
-    static constexpr float HITBOX_RADIUS = 6.0f;  // 判定圈半径，缩放2倍后为12像素
+    static constexpr float HITBOX_RADIUS = 3.0f;  // 判定圈半径，缩小50%
 
     sf::Vector2f getPosition() const { return m_sprite.getPosition(); }
     sf::Vector2f getHitboxCenter() const {
         sf::Vector2f pos = m_sprite.getPosition();
         return sf::Vector2f(pos.x, pos.y + 10.f);  // 判定点略微偏下
     }
+    void setPosition(float x, float y) { m_sprite.setPosition(x, y); }
     float getHitboxRadius() const { return HITBOX_RADIUS; }
     bool isFocused() const { return m_isFocused; }
 
@@ -44,6 +45,8 @@ public:
 
     int getLife() const { return m_life; }
     int getBombs() const { return m_bombs; }
+    void setLife(int life) { m_life = life; }
+    void setBombs(int bombs) { m_bombs = bombs; }
     bool isAlive() const { return m_life > 0; }
 
     void useBomb();

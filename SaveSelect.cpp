@@ -53,7 +53,6 @@ static const char* diffName(int d) {
 static constexpr float TITLE_Y = 120.f;        // 标题Y位置
 static constexpr float SLOT_Y[NUM_SAVE_SLOTS] = { 220.f, 380.f, 540.f }; // Slot Y位置（文字中心）
 static constexpr float INFO_OFFSET_Y = 50.f;  // 说明文字在Slot下方偏移（50px间距）
-static constexpr float SCREEN_CENTER_X = 640.f; // 窗口总宽度1280的水平居中
 
 // ---- SaveSelect implementation ----
 SaveSelect::SaveSelect(const sf::Font& font) {
@@ -138,6 +137,10 @@ void SaveSelect::refresh() {
     }
 }
 
+void SaveSelect::setWindowSize(float size) {
+    m_centerX = size / 2.f;
+}
+
 int SaveSelect::handleEvent(const sf::Event& event) {
     if (event.type != sf::Event::KeyPressed)
         return -1;
@@ -204,12 +207,12 @@ void SaveSelect::update(float deltaTime) {
     // 框中心Y = Slot文字中心Y + 20（文字和说明文字中间的位置）
     float boxCenterY = SLOT_Y[m_selected] + 20.f;
     sf::Vector2f hlPos = m_highlight.getPosition();
-    m_highlight.setPosition(SCREEN_CENTER_X, hlPos.y + (boxCenterY - hlPos.y) * 0.2f);
+    m_highlight.setPosition(m_centerX, hlPos.y + (boxCenterY - hlPos.y) * 0.2f);
 
     // Arrow wobble animation
     m_arrowTimer += deltaTime * 8.f;
     float arrowY = SLOT_Y[m_selected];
-    m_arrow.setPosition(SCREEN_CENTER_X - totalWidth / 2.f - 30.f, arrowY);
+    m_arrow.setPosition(m_centerX - totalWidth / 2.f - 30.f, arrowY);
     m_arrow.setScale(1.f + std::sin(m_arrowTimer) * 0.15f, 1.f + std::sin(m_arrowTimer) * 0.15f);
 }
 
@@ -217,7 +220,7 @@ void SaveSelect::draw(sf::RenderWindow& window) {
     // 计算标题位置（水平居中）
     sf::FloatRect titleBounds = m_title.getLocalBounds();
     m_title.setOrigin(titleBounds.width / 2.f, titleBounds.height / 2.f);
-    m_title.setPosition(SCREEN_CENTER_X, TITLE_Y);
+    m_title.setPosition(m_centerX, TITLE_Y);
 
     // 绘制标题
     window.draw(m_title);
@@ -233,13 +236,13 @@ void SaveSelect::draw(sf::RenderWindow& window) {
         // 存档选项文字：水平居中
         sf::FloatRect nameBounds = m_slotNames[i].getLocalBounds();
         m_slotNames[i].setOrigin(nameBounds.width / 2.f, nameBounds.height / 2.f);
-        m_slotNames[i].setPosition(SCREEN_CENTER_X, slotY);
+        m_slotNames[i].setPosition(m_centerX, slotY);
         window.draw(m_slotNames[i]);
 
         // 说明文字：在选项下方40像素，水平居中
         sf::FloatRect infoBounds = m_slotInfos[i].getLocalBounds();
         m_slotInfos[i].setOrigin(infoBounds.width / 2.f, infoBounds.height / 2.f);
-        m_slotInfos[i].setPosition(SCREEN_CENTER_X, slotY + INFO_OFFSET_Y);
+        m_slotInfos[i].setPosition(m_centerX, slotY + INFO_OFFSET_Y);
         window.draw(m_slotInfos[i]);
     }
 }

@@ -121,6 +121,9 @@ public:
     // 4. 双圈圆形弹幕：两圈子弹，以不同角度错开
     void spawnDoubleCircle(sf::Vector2f pos, int count, float speed, float radius = 8.f);
 
+    // 4-2. 双圈反向旋转弹幕：两组子弹围绕Boss反方向旋转发射
+    void spawnDoubleCircleRotating(sf::Vector2f pos, int count, float speed, float rotSpeed, float radius = 8.f);
+
     // ========== 螺旋与环形 ==========
     // 5. 螺旋弹幕：子弹随时间递增角度，形成旋转螺旋轨迹
     void spawnSpiral(sf::Vector2f pos, float startAngle, float angleStep, float speed, float radius = 8.f, int texType = 0);

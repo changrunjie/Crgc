@@ -9,6 +9,18 @@ struct SaveData {
     int progress;    // 游戏进度（百分比）
     int lives;
     int bombs;
+
+    // 玩家位置
+    float playerPosX;
+    float playerPosY;
+
+    // Boss 状态（最多2个）
+    int bossCount;
+    int bossHp[2];
+    int bossMaxHp[2];
+    float bossPosX[2];
+    float bossPosY[2];
+    int bossState[2];  // BossState 枚举值
 };
 
 static constexpr int NUM_SAVE_SLOTS = 3;
@@ -26,6 +38,7 @@ public:
     explicit SaveSelect(const sf::Font& font);
 
     void refresh();  // re-scan save files
+    void setWindowSize(float size);
     int  handleEvent(const sf::Event& event);  // -1=none, 0=back, 1=load/save
     void update(float deltaTime);
     void draw(sf::RenderWindow& window);
@@ -40,6 +53,7 @@ public:
     void setSaveMode(bool saveMode) { m_isSaveMode = saveMode; }
 
 private:
+    float m_centerX = 640.f;  // 居中X坐标（默认1280坐标系）
     int m_selected = 0;
     bool m_saveExists[NUM_SAVE_SLOTS];
     SaveData m_saves[NUM_SAVE_SLOTS];

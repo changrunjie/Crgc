@@ -266,6 +266,35 @@ void EnemyBulletManager::spawnDoubleCircle(sf::Vector2f pos, int count, float sp
     }
 }
 
+// 4-2. 双圈反向旋转弹幕：两组子弹围绕Boss反方向旋转发射
+void EnemyBulletManager::spawnDoubleCircleRotating(sf::Vector2f pos, int count, float speed, float rotSpeed, float radius) {
+    if (count <= 0) return;
+    static float globalAngle = 0.f;
+    float angleStep = 360.f / count;
+
+    // 第一组：顺时针旋转
+    for (int i = 0; i < count; ++i) {
+        float angle = globalAngle + angleStep * i;
+        float bx = pos.x + std::cos(angle * 3.14159f / 180.f) * 25.f;
+        float by = pos.y + std::sin(angle * 3.14159f / 180.f) * 25.f;
+        int typeIdx = i % BULLET_TYPE_COUNT;
+        int fileIdx = i % 5;
+        spawnSingle(sf::Vector2f(bx, by), angle, speed, radius, typeIdx, fileIdx);
+    }
+
+    // 第二组：逆时针旋转（使用负角度）
+    for (int i = 0; i < count; ++i) {
+        float angle = -globalAngle + angleStep * i;
+        float bx = pos.x + std::cos(angle * 3.14159f / 180.f) * 25.f;
+        float by = pos.y + std::sin(angle * 3.14159f / 180.f) * 25.f;
+        int typeIdx = (i + 5) % BULLET_TYPE_COUNT;
+        int fileIdx = (i + 2) % 5;
+        spawnSingle(sf::Vector2f(bx, by), angle, speed, radius, typeIdx, fileIdx);
+    }
+
+    globalAngle += rotSpeed;
+}
+
 // ========== 螺旋与环形 ==========
 
 // 5. 螺旋弹幕

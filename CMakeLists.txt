@@ -66,7 +66,7 @@ target_link_libraries(game
 
 # Windows specific configuration
 if(WIN32)
-    target_link_libraries(game ws2_32)
+    target_link_libraries(game ws2_32 imm32)
 endif()
 
 # Print configuration info

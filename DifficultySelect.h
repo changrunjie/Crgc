@@ -20,6 +20,7 @@ public:
     explicit DifficultySelect(const sf::Font& font);
 
     void reset();
+    void setWindowSize(float size);
     int  handleEvent(const sf::Event& event);   // returns: -1=no change, 0=back to menu, 1=start game
     void update(float deltaTime);
     void draw(sf::RenderWindow& window);
@@ -28,6 +29,7 @@ public:
     const DifficultyParams& getCurrentParams() const { return m_currentParams; }
 
 private:
+    float m_centerX = 640.f;  // 居中X坐标（默认1280坐标系）
     Difficulty m_selected = EASY;
     DifficultyParams m_currentParams;
 

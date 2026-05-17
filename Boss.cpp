@@ -6,7 +6,10 @@
 Boss::Boss(const sf::Texture* texture) : m_texture(texture) {
     if (m_texture) {
         m_sprite.setTexture(*m_texture);
-        m_sprite.setScale(2.f, 2.f);
+        m_sprite.setScale(1.6f, 1.6f);
+        m_sprite.setOrigin(64.f, 64.f);  // daiyousei 128x128, 居中
+        // 立即设置纹理区域，防止闪烁
+        m_sprite.setTextureRect(sf::IntRect(0, 0, 128, 128));
     }
 
     initAnimations();
@@ -14,128 +17,97 @@ Boss::Boss(const sf::Texture* texture) : m_texture(texture) {
 
     // 初始化攻击阶段 - 优化弹幕密度，增加一圈/两圈放射式和追踪弹
     m_phases = {
-        // Phase 0: 双圈圆形弹幕 - 两圈均匀分布
-        {"符卡「双圈弹」", 4.f, 0, 200.f, 0.4f, 8, 0.f, false},
+        // Phase 0: 双圈反向旋转弹幕 - 两组子弹反方向旋转
+        {"符卡「双圈弹」", 4.f, 15, 200.f, 0.4f, 8, 0.f, 30.f, false},
         // Phase 1: 扇形弹幕 - 较少数量
-        {"符卡「扇形弹」", 3.5f, 1, 220.f, 0.35f, 5, 80.f, false},
+        {"符卡「扇形弹」", 3.5f, 1, 220.f, 0.35f, 5, 80.f, 0.f, false},
         // Phase 2: 追踪弹 - 向玩家方向发射
-        {"符卡「追踪弹」", 4.f, 2, 280.f, 0.4f, 3, 0.f, false},
+        {"符卡「追踪弹」", 4.f, 2, 280.f, 0.4f, 3, 0.f, 0.f, false},
         // Phase 3: 一圈圆形弹幕
-        {"符卡「单圈弹」", 3.f, 3, 180.f, 0.5f, 10, 360.f, false},
+        {"符卡「单圈弹」", 3.f, 3, 180.f, 0.5f, 10, 360.f, 0.f, false},
         // Phase 4: 预瞄追踪弹
-        {"符卡「预瞄弹」", 4.f, 4, 300.f, 0.5f, 3, 0.f, false},
+        {"符卡「预瞄弹」", 4.f, 4, 300.f, 0.5f, 3, 0.f, 0.f, false},
         // Phase 5: 旋转环形弹幕（使用自动旋转贴图）
-        {"符卡「旋转环」", 5.f, 5, 180.f, 0.35f, 8, 0.f, false},
+        {"符卡「旋转环」", 5.f, 5, 180.f, 0.35f, 8, 0.f, 0.f, false},
         // Phase 6: 波浪弹幕 - 较少数量
-        {"符卡「波浪弹」", 3.5f, 6, 200.f, 0.4f, 6, 60.f, false},
+        {"符卡「波浪弹」", 3.5f, 6, 200.f, 0.4f, 6, 60.f, 0.f, false},
         // Phase 7: 双方向扇形
-        {"符卡「双向弹」", 4.f, 7, 240.f, 0.35f, 5, 60.f, false},
+        {"符卡「双向弹」", 4.f, 7, 240.f, 0.35f, 5, 60.f, 0.f, false},
         // Phase 8: 随机弹幕
-        {"符卡「随机弹」", 3.5f, 8, 260.f, 0.3f, 8, 0.f, false},
+        {"符卡「随机弹」", 3.5f, 8, 260.f, 0.3f, 8, 0.f, 0.f, false},
         // Phase 9: 弹幕序列
-        {"符卡「序列弹」", 4.f, 9, 220.f, 0.35f, 8, 0.f, false},
+        {"符卡「序列弹」", 4.f, 9, 220.f, 0.35f, 8, 0.f, 0.f, false},
         // Phase 10: 大型追踪弹
-        {"符卡「大型追踪」", 4.5f, 10, 200.f, 0.5f, 2, 0.f, false},
+        {"符卡「大型追踪」", 4.5f, 10, 200.f, 0.5f, 2, 0.f, 0.f, false},
         // Phase 11: 环形弹幕
-        {"符卡「环形弹」", 4.f, 11, 160.f, 0.45f, 10, 0.f, false},
+        {"符卡「环形弹」", 4.f, 11, 160.f, 0.45f, 10, 0.f, 0.f, false},
         // Phase 12: 双圈+单发组合
-        {"符卡「组合弹」", 5.f, 12, 200.f, 0.4f, 12, 0.f, false},
+        {"符卡「组合弹」", 5.f, 12, 200.f, 0.4f, 12, 0.f, 0.f, false},
         // Phase 13: 螺旋弹幕
-        {"符卡「螺旋弹」", 4.5f, 13, 250.f, 0.25f, 6, 0.f, false},
+        {"符卡「螺旋弹」", 4.5f, 13, 250.f, 0.25f, 6, 0.f, 0.f, false},
         // Phase 14: 密集扇形
-        {"符卡「密集扇形」", 3.f, 14, 180.f, 0.5f, 7, 120.f, false},
+        {"符卡「密集扇形」", 3.f, 14, 180.f, 0.5f, 7, 120.f, 0.f, false},
     };
 }
 
 void Boss::initAnimations() {
-    // ---- idle: y=0, 4帧，每帧0.1秒 ----
+    // daiyousei.png - 128x128 每帧，8列 x 4行，紧密排列
+    // 只使用保留的帧：第0-1列
+    const int FRAME_W = 128;
+    const int FRAME_H = 128;
+
+    // ---- idle: y=0, 只用第0-1列, 2帧循环, 每帧0.25秒 ----
     {
         Animation anim;
         anim.name = "idle";
         anim.loop = true;
-        anim.frames = {
-            {sf::IntRect(0, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(32, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(64, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(96, 0, 32, 48), 0.1f, 16.f, 24.f}
-        };
+        for (int i = 0; i < 2; ++i) {
+            anim.frames.push_back({sf::IntRect(i * FRAME_W, 0, FRAME_W, FRAME_H), 0.25f, 64.f, 64.f});
+        }
         for (auto& f : anim.frames) anim.totalDuration += f.duration;
         m_animations["idle"] = anim;
     }
 
-    // ---- move_forword: y=0, 4帧，每帧0.1秒 ----
+    // ---- walk: y=128, 只用第0-1列, 2帧循环, 每帧0.20秒 ----
     {
         Animation anim;
-        anim.name = "move_forword";
+        anim.name = "walk";
         anim.loop = true;
-        anim.frames = {
-            {sf::IntRect(128, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(160, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(192, 0, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(224, 0, 32, 48), 0.1f, 16.f, 24.f}
-        };
+        for (int i = 0; i < 2; ++i) {
+            anim.frames.push_back({sf::IntRect(i * FRAME_W, FRAME_H, FRAME_W, FRAME_H), 0.20f, 64.f, 64.f});
+        }
         for (auto& f : anim.frames) anim.totalDuration += f.duration;
-        m_animations["move_forword"] = anim;
+        m_animations["walk"] = anim;
     }
 
-    // ---- left (转身): y=48, 4帧，每帧0.05秒 ----
+    // ---- attack: y=256, 只用第0列, 非循环 ----
     {
         Animation anim;
-        anim.name = "left";
+        anim.name = "attack";
         anim.loop = false;
-        anim.frames = {
-            {sf::IntRect(0, 48, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(32, 48, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(64, 48, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(96, 48, 32, 48), 0.05f, 16.f, 24.f}
-        };
+        anim.frames.push_back({sf::IntRect(0, FRAME_H * 2, FRAME_W, FRAME_H), 0.30f, 64.f, 64.f});
         for (auto& f : anim.frames) anim.totalDuration += f.duration;
-        m_animations["left"] = anim;
+        m_animations["attack"] = anim;
     }
 
-    // ---- move_left (向左移动): y=48, 4帧，每帧0.1秒 ----
+    // ---- hit: y=384, 只用第0列, 非循环 ----
     {
         Animation anim;
-        anim.name = "move_left";
-        anim.loop = true;
-        anim.frames = {
-            {sf::IntRect(128, 48, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(160, 48, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(192, 48, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(224, 48, 32, 48), 0.1f, 16.f, 24.f}
-        };
-        for (auto& f : anim.frames) anim.totalDuration += f.duration;
-        m_animations["move_left"] = anim;
-    }
-
-    // ---- right (转身): y=96, 4帧，每帧0.05秒 ----
-    {
-        Animation anim;
-        anim.name = "right";
+        anim.name = "hit";
         anim.loop = false;
-        anim.frames = {
-            {sf::IntRect(0, 96, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(32, 96, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(64, 96, 32, 48), 0.05f, 16.f, 24.f},
-            {sf::IntRect(96, 96, 32, 48), 0.05f, 16.f, 24.f}
-        };
+        anim.frames.push_back({sf::IntRect(0, FRAME_H * 3, FRAME_W, FRAME_H), 0.25f, 64.f, 64.f});
         for (auto& f : anim.frames) anim.totalDuration += f.duration;
-        m_animations["right"] = anim;
+        m_animations["hit"] = anim;
     }
 
-    // ---- move_right (向右移动): y=96, 4帧，每帧0.1秒 ----
+    // ---- die: y=384, 只用第0列, 非循环 ----
     {
         Animation anim;
-        anim.name = "move_right";
-        anim.loop = true;
-        anim.frames = {
-            {sf::IntRect(128, 96, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(160, 96, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(192, 96, 32, 48), 0.1f, 16.f, 24.f},
-            {sf::IntRect(224, 96, 32, 48), 0.1f, 16.f, 24.f}
-        };
+        anim.name = "die";
+        anim.loop = false;
+        anim.frames.push_back({sf::IntRect(0, FRAME_H * 3, FRAME_W, FRAME_H), 0.25f, 64.f, 64.f});
         for (auto& f : anim.frames) anim.totalDuration += f.duration;
-        m_animations["move_right"] = anim;
+        m_animations["die"] = anim;
     }
 }
 
@@ -165,8 +137,13 @@ void Boss::updateAnimation(float deltaTime) {
     const Animation& anim = it->second;
     if (anim.frames.empty()) return;
 
-    // 非循环动画播完后保持最后一帧
-    if (m_animFinished) return;
+    // 非循环动画播完后回到待机动画
+    if (m_animFinished) {
+        if (m_currentAnimName == "hit" || m_currentAnimName == "die") {
+            playAnimation("idle");
+        }
+        return;
+    }
 
     m_animTimer += deltaTime;
 
@@ -255,24 +232,24 @@ void Boss::update(float deltaTime, sf::Vector2f playerPos, EnemyBulletManager* b
     float velThreshold = 0.5f;
 
     if (m_state == BossState::ENTERING) {
-        playAnimation("move_forword");
+        playAnimation("walk");
     } else if (m_state == BossState::DEFEATED) {
         playAnimation("idle");
     } else if (m_state == BossState::EXITING) {
-        playAnimation("move_forword");
+        playAnimation("walk");
     } else {
         // 战斗中：根据水平移动方向选择动画
         if (velX < -velThreshold) {
             // 向左移动
             if (m_animState != BossAnimState::MOVE_LEFT) {
                 m_animState = BossAnimState::MOVE_LEFT;
-                playAnimation("move_left");
+                playAnimation("walk");
             }
         } else if (velX > velThreshold) {
             // 向右移动
             if (m_animState != BossAnimState::MOVE_RIGHT) {
                 m_animState = BossAnimState::MOVE_RIGHT;
-                playAnimation("move_right");
+                playAnimation("walk");
             }
         } else {
             // 基本静止或微小移动
@@ -319,6 +296,10 @@ void Boss::updateFighting(float deltaTime, sf::Vector2f playerPos, EnemyBulletMa
         if (m_attackTimer >= phase.bulletInterval) {
             m_attackTimer = 0.f;
             executeAttackPattern(phase.patternType, playerPos, bulletManager);
+            // 播放攻击动画
+            if (m_animState != BossAnimState::ATTACK) {
+                playAttackAnim();
+            }
         }
 
         // 符卡时间到，切换到下一阶段
@@ -358,6 +339,7 @@ void Boss::executeAttackPattern(int patternType, sf::Vector2f playerPos, EnemyBu
         case 12: patternCombo(playerPos, bulletManager); break;          // 组合
         case 13: patternSpiral(playerPos, bulletManager); break;         // 螺旋
         case 14: patternDenseFan(playerPos, bulletManager); break;       // 密集扇形
+        case 15: patternDoubleCircleRotating(playerPos, bulletManager); break; // 双圈反向旋转
     }
 }
 
@@ -485,6 +467,27 @@ void Boss::patternDenseFan(sf::Vector2f playerPos, EnemyBulletManager* bulletMan
     bulletManager->spawnFan(pos, 90.f, phase.bulletCountPerWave, phase.spreadAngle, phase.bulletSpeed * m_bulletSpeedMult, 8.f, 3);
 }
 
+// 15: 双圈反向旋转弹幕
+void Boss::patternDoubleCircleRotating(sf::Vector2f playerPos, EnemyBulletManager* bulletManager) {
+    const AttackPhase& phase = m_phases[m_currentPhase];
+    sf::Vector2f pos = m_sprite.getPosition();
+    bulletManager->spawnDoubleCircleRotating(pos, phase.bulletCountPerWave, phase.bulletSpeed * m_bulletSpeedMult, phase.rotSpeed, 8.f);
+}
+
+void Boss::playHitAnim() {
+    if (m_currentAnimName != "hit") {
+        playAnimation("hit");
+        m_animState = BossAnimState::HIT;
+    }
+}
+
+void Boss::playAttackAnim() {
+    if (m_currentAnimName != "attack") {
+        playAnimation("attack");
+        m_animState = BossAnimState::ATTACK;
+    }
+}
+
 void Boss::takeDamage(int damage) {
     if (!canBeHit()) return;
     m_hp -= damage;
@@ -492,6 +495,10 @@ void Boss::takeDamage(int damage) {
         m_hp = 0;
         m_state = BossState::DEFEATED;
         m_stateTimer = 0.f;
+        playAnimation("die");  // 播放死亡动画
+        m_animState = BossAnimState::HIT;
+    } else {
+        playHitAnim();  // 播放受击动画
     }
 }
 
@@ -518,21 +525,6 @@ void Boss::render(sf::RenderWindow& window) {
     }
 
     window.draw(m_sprite);
-
-    // 绘制Boss血条
-    if (m_state == BossState::SPELL_CARD || m_state == BossState::FIGHTING) {
-        sf::RectangleShape bgBar(sf::Vector2f(200.f, 12.f));
-        bgBar.setFillColor(sf::Color(50, 50, 50));
-        bgBar.setOrigin(100.f, 6.f);
-        bgBar.setPosition(m_sprite.getPosition().x, m_sprite.getPosition().y + 70.f);
-        window.draw(bgBar);
-
-        sf::RectangleShape hpBar(sf::Vector2f(200.f * getHpPercent(), 12.f));
-        hpBar.setFillColor(sf::Color(255, 50, 50));
-        hpBar.setOrigin(100.f, 6.f);
-        hpBar.setPosition(m_sprite.getPosition().x, m_sprite.getPosition().y + 70.f);
-        window.draw(hpBar);
-    }
 }
 
 // ---- BossManager ----
@@ -541,11 +533,11 @@ BossManager::BossManager() {
 }
 
 bool BossManager::initTexture() {
-    // 加载Boss贴图：使用玩家角色贴图 reimu.png
-    if (!m_bossTexture.loadFromFile("assets/image/player/player/reimu.png")) {
+    // 加载Boss贴图：大眼妹 daiyousei.png
+    if (!m_bossTexture.loadFromFile("assets/image/player/enemy/daiyousei.png")) {
         // 如果加载失败，创建一个备用彩色贴图
         sf::Image img;
-        img.create(64, 64, sf::Color(200, 50, 50, 200));
+        img.create(128, 128, sf::Color(100, 200, 150, 200));
         m_bossTexture.loadFromImage(img);
     }
     return true;
@@ -606,6 +598,17 @@ void BossManager::checkPlayerBullets(const PlayerBullet* playerBullets, int bull
 
 void BossManager::clearAll() {
     m_bosses.clear();
+}
+
+void BossManager::restore(int hp, int maxHp, float x, float y, BossState state) {
+    if (m_bosses.size() < 2) {
+        m_bosses.emplace_back(&m_bossTexture);
+        Boss& boss = m_bosses.back();
+        boss.init(maxHp, sf::Vector2f(x, y), sf::Vector2f(x, y));
+        boss.setHp(hp);
+        boss.setPosition(x, y);
+        boss.setState(state);
+    }
 }
 
 bool BossManager::hasAliveBoss() const {
